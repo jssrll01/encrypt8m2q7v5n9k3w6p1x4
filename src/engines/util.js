@@ -1,3 +1,19 @@
+const g = globalThis
+if (typeof g.process === 'undefined') {
+  g.process = {
+    env: {},
+    argv: [],
+    version: '',
+    versions: {},
+    platform: 'browser',
+    browser: true,
+    cwd: () => '/',
+    emitWarning: () => {},
+    nextTick: (f, ...x) => queueMicrotask(() => f(...x)),
+    hrtime: () => [0, 0]
+  }
+}
+
 const A = '\u0001'
 const B = '\u0002'
 

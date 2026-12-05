@@ -111,3 +111,8 @@
 .eb-card button{height:48px;padding:0 24px;border:0;border-radius:14px;font:700 16px inherit;color:#fff;background:linear-gradient(135deg,#8b5cf6,#22b8e8)}
 .logo{width:38px;height:38px;border-radius:12px;background:none;overflow:hidden;box-shadow:0 6px 22px rgba(109,74,255,.5),inset 0 0 0 1px rgba(255,255,255,.14)}
 .logo svg{display:block;width:100%;height:100%}
+.net{position:fixed;top:calc(10px + env(safe-area-inset-top));right:12px;z-index:25;display:flex;align-items:center;gap:7px;padding:6px 12px;border-radius:99px;font-size:12px;font-weight:700;background:rgba(26,26,29,.9);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--line2);animation:drop2 .3s cubic-bezier(.2,.9,.3,1.2) both}
+.net i{width:8px;height:8px;border-radius:50%;background:#fbbf24;box-shadow:0 0 10px #fbbf24}
+.net-on{border-color:rgba(52,211,153,.5)}
+.net-on i{background:#34d399;box-shadow:0 0 10px #34d399}
+@keyframes drop2{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:none}}

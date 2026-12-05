@@ -8,6 +8,7 @@ import CodeInput from './components/CodeInput.jsx'
 import FloatingProgress from './components/FloatingProgress.jsx'
 import ResultPanel from './components/ResultPanel.jsx'
 import Toast from './components/Toast.jsx'
+import OnlineStatus from './components/OnlineStatus.jsx'
 import ErrorBoundary from './components/ErrorBoundary.jsx'
 
 const DURATION = 5000
@@ -181,6 +182,7 @@ function Main() {
       </main>
 
       {busy && <FloatingProgress duration={DURATION} onDone={finish} />}
+      <OnlineStatus />
       <Toast toast={toast} onDone={clearToast} />
 
       <footer className="bar">

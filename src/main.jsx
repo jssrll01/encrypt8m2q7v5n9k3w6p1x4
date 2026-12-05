@@ -32,3 +32,23 @@ document.addEventListener('keydown', (e) => {
 }, true)
 
 createRoot(document.getElementById('root')).render(<App />)
+
+if ('serviceWorker' in navigator && import.meta.env.PROD) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker
+      .register('/sw.js', { updateViaCache: 'none' })
+      .then((reg) => {
+        reg.addEventListener('updatefound', () => {
+          const w = reg.installing
+          if (!w) return
+          w.addEventListener('statechange', () => {
+            if (w.state === 'installed') {
+              const kind = navigator.serviceWorker.controller ? 'update' : 'ready'
+              window.dispatchEvent(new CustomEvent('sw-state', { detail: kind }))
+            }
+          })
+        })
+      })
+      .catch(() => {})
+  })
+}

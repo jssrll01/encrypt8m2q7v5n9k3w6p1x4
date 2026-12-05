@@ -1,1 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><rect width="512" height="512" rx="112" fill="#121214"/><rect x="150" y="230" width="212" height="160" rx="32" fill="#8b5cf6"/><path d="M196 230v-42a60 60 0 0 1 120 0v42" fill="none" stroke="#22d3ee" stroke-width="28" stroke-linecap="round"/><circle cx="256" cy="310" r="20" fill="#0b0b0d"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40">
+<defs>
+<linearGradient id="a" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a78bfa"/><stop offset=".5" stop-color="#6d4aff"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+<linearGradient id="b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".38"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<clipPath id="c"><rect width="40" height="40" rx="9"/></clipPath>
+</defs>
+<g clip-path="url(#c)"><rect width="40" height="40" fill="url(#a)"/><rect width="40" height="22" fill="url(#b)"/></g>
+<path d="M16.5 10.5C13 10.5 12.5 12.5 12.5 15V17.2C12.5 18.9 11.6 20 9 20C11.6 20 12.5 21.1 12.5 22.8V25C12.5 27.5 13 29.5 16.5 29.5" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M23.5 10.5C27 10.5 27.5 12.5 27.5 15V17.2C27.5 18.9 28.4 20 31 20C28.4 20 27.5 21.1 27.5 22.8V25C27.5 27.5 27 29.5 23.5 29.5" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,117 @@
+Web Development Languages
+HTML Source Obfuscation
+CSS Source Obfuscation
+JavaScript Obfuscation
+TypeScript Obfuscation
+JSX Obfuscation
+TSX Obfuscation
+JSON Configuration Obfuscation
+XML Obfuscation
+SVG Source Obfuscation
+WebAssembly Obfuscation
+GraphQL Query Obfuscation
+SQL Query Obfuscation
+JavaScript Frameworks & Libraries
+React Application Obfuscation
+Next.js Application Obfuscation
+Vue.js Application Obfuscation
+Nuxt.js Application Obfuscation
+Angular Application Obfuscation
+Svelte Application Obfuscation
+SvelteKit Application Obfuscation
+SolidJS Application Obfuscation
+Qwik Application Obfuscation
+Astro Application Obfuscation
+Ember.js Application Obfuscation
+Backbone.js Application Obfuscation
+Gatsby Application Obfuscation
+Remix Application Obfuscation
+Preact Application Obfuscation
+Alpine.js Application Obfuscation
+Lit Application Obfuscation
+Stencil Application Obfuscation
+jQuery Application Obfuscation
+Electron Application Obfuscation
+React Native Application Obfuscation
+Expo Application Obfuscation
+CSS Frameworks & Preprocessors
+Tailwind CSS Class Obfuscation
+Bootstrap Class Obfuscation
+Bulma Class Obfuscation
+Foundation Class Obfuscation
+Materialize CSS Class Obfuscation
+Semantic UI Class Obfuscation
+Chakra UI Class Obfuscation
+Material UI Class Obfuscation
+Ant Design Class Obfuscation
+Sass/SCSS Source Obfuscation
+Less Source Obfuscation
+Stylus Source Obfuscation
+CSS Selector Obfuscation
+CSS Class Name Obfuscation
+CSS Variable Name Obfuscation
+General Programming Languages
+Python Code Obfuscation
+PHP Code Obfuscation
+Java Bytecode Obfuscation
+Kotlin Code Obfuscation
+Swift Code Obfuscation
+Objective-C Binary Obfuscation
+C Binary Obfuscation
+C++ Binary Obfuscation
+C# Assembly Obfuscation
+F# Assembly Obfuscation
+Go Binary Obfuscation
+Rust Binary Obfuscation
+Ruby Code Obfuscation
+Perl Code Obfuscation
+Lua Code Obfuscation
+Dart Code Obfuscation
+R Code Obfuscation
+Julia Code Obfuscation
+Scala Bytecode Obfuscation
+Groovy Bytecode Obfuscation
+Elixir BEAM Obfuscation
+Erlang BEAM Obfuscation
+Haskell Binary Obfuscation
+Clojure Bytecode Obfuscation
+OCaml Binary Obfuscation
+Fortran Binary Obfuscation
+COBOL Binary Obfuscation
+Assembly Code Obfuscation
+PowerShell Script Obfuscation
+Bash Script Obfuscation
+Shell Script Obfuscation
+MATLAB Code Obfuscation
+Solidity Source Obfuscation
+Move Source Obfuscation
+Backend Frameworks
+Node.js Application Obfuscation
+Express.js Application Obfuscation
+NestJS Application Obfuscation
+Fastify Application Obfuscation
+Django Application Obfuscation
+Flask Application Obfuscation
+FastAPI Application Obfuscation
+Laravel Application Obfuscation
+Symfony Application Obfuscation
+CodeIgniter Application Obfuscation
+Spring Boot Application Obfuscation
+ASP.NET Core Application Obfuscation
+Ruby on Rails Application Obfuscation
+Phoenix Application Obfuscation
+Gin Application Obfuscation
+Fiber Application Obfuscation
+Actix Web Application Obfuscation
+Rocket Application Obfuscation
+Mobile & Cross-Platform Frameworks
+Flutter Application Obfuscation
+React Native Application Obfuscation
+Ionic Application Obfuscation
+Capacitor Application Obfuscation
+NativeScript Application Obfuscation
+.NET MAUI Application Obfuscation
+Xamarin Application Obfuscation
+Apache Cordova Application Obfuscation
+Tauri Application Obfuscation
+Electron Application Obfuscation

@@ -1,0 +1,115 @@
+Web Development Languages
+HTML Minification
+CSS Minification
+JavaScript Minification
+TypeScript Minification
+JSX Minification
+TSX Minification
+JSON Minification
+XML Minification
+SVG Minification
+WebAssembly Optimization
+GraphQL Query Minification
+SQL Query Minification
+JavaScript Frameworks & Libraries
+React Minification
+Next.js Minification
+Vue.js Minification
+Nuxt.js Minification
+Angular Minification
+Svelte Minification
+SvelteKit Minification
+SolidJS Minification
+Qwik Minification
+Astro Minification
+Ember.js Minification
+Backbone.js Minification
+Gatsby Minification
+Remix Minification
+Preact Minification
+Alpine.js Minification
+Lit Minification
+Stencil Minification
+jQuery Minification
+Electron Application Minification
+React Native Minification
+Expo Application Minification
+CSS Frameworks & Preprocessors
+Tailwind CSS Minification
+Bootstrap Minification
+Bulma Minification
+Foundation Minification
+Materialize CSS Minification
+Semantic UI Minification
+Chakra UI Style Minification
+Material UI Style Minification
+Ant Design Style Minification
+Sass/SCSS Minification
+Less Minification
+Stylus Minification
+PostCSS Minification
+General Programming Languages
+Python Optimization
+PHP Minification
+Java Minification
+Kotlin Optimization
+Swift Optimization
+Objective-C Optimization
+C Minification/Optimization
+C++ Minification/Optimization
+C# Minification/Optimization
+F# Optimization
+Go Optimization
+Rust Optimization
+Ruby Minification
+Perl Minification
+Lua Minification
+Dart Optimization
+R Optimization
+Julia Optimization
+Scala Optimization
+Groovy Optimization
+Elixir Optimization
+Erlang Optimization
+Haskell Optimization
+Clojure Optimization
+OCaml Optimization
+Fortran Optimization
+COBOL Optimization
+Assembly Optimization
+PowerShell Optimization
+Bash Optimization
+Shell Script Optimization
+MATLAB Optimization
+Solidity Optimization
+Move Optimization
+Backend Frameworks
+Node.js Production Minification
+Express.js Production Minification
+NestJS Production Minification
+Fastify Production Minification
+Django Optimization
+Flask Optimization
+FastAPI Optimization
+Laravel Optimization
+Symfony Optimization
+CodeIgniter Optimization
+Spring Boot Optimization
+ASP.NET Core Optimization
+Ruby on Rails Optimization
+Phoenix Framework Optimization
+Gin Framework Optimization
+Fiber Framework Optimization
+Actix Web Optimization
+Rocket Framework Optimization
+Mobile & Cross-Platform Frameworks
+Flutter Optimization
+React Native Minification
+Ionic Minification
+Capacitor Application Minification
+NativeScript Minification
+.NET MAUI Optimization
+Xamarin Optimization
+Apache Cordova Minification
+Tauri Application Optimization
+Electron Application Minification

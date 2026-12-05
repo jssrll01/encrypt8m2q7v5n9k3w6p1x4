@@ -3,6 +3,7 @@ import { genericMin, genericObf } from './generic.js'
 import { stripTypes } from './tsstrip.js'
 import { cssMin } from './web.js'
 
+let terr = ''
 const BASE = { compress: { passes: 2 }, mangle: true, format: { comments: false } }
 const SAFE = { compress: false, mangle: false, format: { comments: false } }
 const OBF = {
@@ -16,15 +17,16 @@ async function tryTerser(code, opts) {
   let t
   try {
     t = lib(await import('terser'), 'minify')
-  } catch {
+  } catch (e) {
+    terr = 'import: ' + String(e && e.message || e).slice(0, 90)
     return null
   }
   for (const module of [false, true]) {
     try {
       const r = await t.minify(code, { ...opts, module })
       if (r && typeof r.code === 'string' && r.code.length) return r.code
-    } catch {
-      /* try the next mode */
+    } catch (e) {
+      terr = 'run: ' + String(e && e.message || e).slice(0, 90)
     }
   }
   return null
@@ -41,7 +43,7 @@ export async function jsMin(code, lang) {
   const note = lang === 'jsx'
     ? 'JSX cannot be read by the real minifier, so safe cleanup was used.'
     : 'This is not plain JavaScript the real minifier can read, so safe cleanup was used.'
-  return basic(genericMin(code, lang === 'jsx' ? 'jsx' : 'javascript'), note)
+  return basic(genericMin(code, lang === 'jsx' ? 'jsx' : 'javascript'), note + (terr ? ' [' + terr + ']' : ''))
 }
 
 export async function jsObf(code, lang) {

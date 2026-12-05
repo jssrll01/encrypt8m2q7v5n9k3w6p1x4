@@ -1,12 +1,15 @@
 import { protect, restore, full, basic, lib } from './util.js'
 
+let why = ''
+
 export async function cssMin(code) {
   try {
     const c = lib(await import('csso'), 'minify')
     return full(c.minify(code).css)
-  } catch {
+  } catch (e) {
+    why = String(e && e.message || e).slice(0, 90)
     const s = String(code).replace(/\/\*[\s\S]*?\*\//g, '').replace(/\s+/g, ' ').replace(/\s*([{};,])\s*/g, '$1').trim()
-    return basic(s, 'Basic mode: the full CSS minifier is not available here.')
+    return basic(s, 'Basic mode: CSS minifier failed: ' + why)
   }
 }
 
@@ -65,8 +68,9 @@ export async function htmlMin(code) {
       minifyCSS: true, minifyJS: true, continueOnParseError: true
     })
     return full(out)
-  } catch {
-    return basic(htmlBasic(code), 'Basic mode: the full HTML minifier is not available here.')
+  } catch (e) {
+    why = String(e && e.message || e).slice(0, 90)
+    return basic(htmlBasic(code), 'Basic mode: HTML minifier failed: ' + why)
   }
 }
 

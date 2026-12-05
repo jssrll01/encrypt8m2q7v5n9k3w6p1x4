@@ -122,9 +122,8 @@ function Main() {
                 </defs>
                 <rect width="40" height="40" fill="url(#lgA)" />
                 <rect width="40" height="22" fill="url(#lgB)" />
-                <path d="M16 13 L9 20 L16 27" fill="none" stroke="#fff" strokeWidth="3.2" strokeLinecap="round" strokeLinejoin="round" />
-                <path d="M24 13 L31 20 L24 27" fill="none" stroke="#fff" strokeWidth="3.2" strokeLinecap="round" strokeLinejoin="round" />
-                <path d="M21.6 11.5 L18.4 28.5" fill="none" stroke="#fff" strokeOpacity="0.8" strokeWidth="2.6" strokeLinecap="round" />
+                <path d="M16.5 10.5 C13 10.5 12.5 12.5 12.5 15 V17.2 C12.5 18.9 11.6 20 9 20 C11.6 20 12.5 21.1 12.5 22.8 V25 C12.5 27.5 13 29.5 16.5 29.5" fill="none" stroke="#fff" strokeWidth="3.2" strokeLinecap="round" strokeLinejoin="round" />
+                <path d="M23.5 10.5 C27 10.5 27.5 12.5 27.5 15 V17.2 C27.5 18.9 28.4 20 31 20 C28.4 20 27.5 21.1 27.5 22.8 V25 C27.5 27.5 27 29.5 23.5 29.5" fill="none" stroke="#fff" strokeWidth="3.2" strokeLinecap="round" strokeLinejoin="round" />
               </svg>
             </div>
             <div>

@@ -33,7 +33,10 @@ export async function runEngine(item, code) {
   const fam = FAMILY[item.engine] || G
   let r
   try {
-    r = await fam[kind](text, item.language)
+    r = await Promise.race([
+      fam[kind](text, item.language),
+      new Promise((resolve, reject) => setTimeout(() => reject(new Error('Timed out after 15 seconds in the ' + item.engine + ' engine.')), 15000))
+    ])
   } catch (e) {
     const msg = e && e.message ? String(e.message) : ''
     throw new Error(msg && msg.length < 140 ? msg : 'This code could not be processed. Check it and try again.')

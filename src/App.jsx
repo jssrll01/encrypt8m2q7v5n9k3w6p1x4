@@ -108,9 +108,23 @@ function Main() {
         <div className="wrap">
           <div className="brand">
             <div className="logo">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round">
-                <rect x="4" y="11" width="16" height="10" rx="2.5" />
-                <path d="M8 11V8a4 4 0 0 1 8 0v3" />
+              <svg viewBox="0 0 40 40" width="100%" height="100%" aria-hidden="true">
+                <defs>
+                  <linearGradient id="lgA" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0" stopColor="#a78bfa" />
+                    <stop offset="0.5" stopColor="#6d4aff" />
+                    <stop offset="1" stopColor="#22d3ee" />
+                  </linearGradient>
+                  <linearGradient id="lgB" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0" stopColor="#fff" stopOpacity="0.38" />
+                    <stop offset="1" stopColor="#fff" stopOpacity="0" />
+                  </linearGradient>
+                </defs>
+                <rect width="40" height="40" fill="url(#lgA)" />
+                <rect width="40" height="22" fill="url(#lgB)" />
+                <path d="M16 13 L9 20 L16 27" fill="none" stroke="#fff" strokeWidth="3.2" strokeLinecap="round" strokeLinejoin="round" />
+                <path d="M24 13 L31 20 L24 27" fill="none" stroke="#fff" strokeWidth="3.2" strokeLinecap="round" strokeLinejoin="round" />
+                <path d="M21.6 11.5 L18.4 28.5" fill="none" stroke="#fff" strokeOpacity="0.8" strokeWidth="2.6" strokeLinecap="round" />
               </svg>
             </div>
             <div>
